@@ -1,7 +1,9 @@
 # Lightweight Federated Intrusion Detection for IoT Edge Networks
 
 **Category:** Federated learning, IoT security, edge intrusion detection
+
 **Status:** Preprint submitted (Preprints.org, December 2026); code and the 276-run results table published on Zenodo (per-run files not yet included).
+
 **[Download code and results from Zenodo](https://zenodo.org/records/25369474)**
 
 **Software DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
@@ -64,3 +66,5 @@ measurements were **not** run. The CIC-IoT2023 data are not redistributed;
 obtain them from the original source and cite it.
 
 Code licence: MIT. Archived results and text: CC BY 4.0.
+
+[Back to Nisar Ali’s portfolio](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/README.md#research)
