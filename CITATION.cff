@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository."
+title: "Code and results for: Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors"
+type: software
+authors:
+  - family-names: Ali
+    given-names: Nisar
+    orcid: "https://orcid.org/0009-0003-2308-8041"
+    affiliation: "Sir Syed University of Engineering and Technology"
+license: MIT
+date-released: "2026-12-25"
+repository-code: "https://github.com/nisarali2186-ux/federated-iot-ids"
