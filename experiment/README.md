@@ -1,4 +1,4 @@
-# Managing Federated Intrusion Detection Across IoT Sites
+# Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors
 Author: Nisar Ali. This folder holds everything needed to repeat the experiments of the paper.
 
 ## Easiest way (Windows)

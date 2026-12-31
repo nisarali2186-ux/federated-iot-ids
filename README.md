@@ -1,8 +1,8 @@
-# Managing Federated Intrusion Detection Across IoT Sites
+# Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors
 
 **Author:** Nisar Ali, Sir Syed University of Engineering and Technology, Karachi, Pakistan ([ORCID](https://orcid.org/0009-0003-2308-8041))
 
-**Status:** the paper *"Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors"* is complete, and its submission to a journal is in progress. It has not been accepted or published. The manuscript is not posted here.
+**Status:** the paper *"Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors"* was submitted to Security and Privacy (Wiley) on 31 December 2026 and is under review. It has not been accepted or published. The manuscript is not posted here.
 
 This repository holds the code, settings, prepared data and all 410 run results of the study.
 

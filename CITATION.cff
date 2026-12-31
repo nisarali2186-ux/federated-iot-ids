@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite this repository."
-title: "Code and results for: Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors"
+title: "Code and results for: Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors"
 type: software
 authors:
   - family-names: Ali
